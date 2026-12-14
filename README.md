@@ -110,4 +110,4 @@ curl -fL 'https://archive.ics.uci.edu/static/public/851/steel+industry+energy+co
 unzip -p steel.zip Steel_industry_data.csv | cut -d, -f1,2 > data/energy.csv
 ```
 
-[Материалы курса](https://github.com/IImbryk/ml_2026) и [домашние задания](https://github.com/Maga258/ml_2026) использованы при выборе задачи и методов. При подготовке кода, проверке расчётов и составлении пояснений использован OpenAI Codex.
+[Материалы курса](https://github.com/IImbryk/ml_2026) и [домашние задания](https://github.com/Maga258/ml_2026) использованы при выборе задачи и методов.
